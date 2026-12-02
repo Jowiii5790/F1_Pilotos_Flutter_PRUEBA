@@ -1,0 +1,35 @@
+{
+    "name": "F1 Pilotos",
+    "short_name": "F1 Pilotos",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#101116",
+    "theme_color": "#E10600",
+    "description": "Consulta y valoracion de pilotos de Formula 1.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+Estas cuatro imagenes son vistas previas ilustrativas creadas a partir del diseno de la app y de un ejemplo de respuesta JSON de OpenF1. No son capturas reales tomadas desde un emulador. Para la entrega definitiva, ejecuta la app y sustituye o complementa estas imagenes con capturas reales del dispositivo.
